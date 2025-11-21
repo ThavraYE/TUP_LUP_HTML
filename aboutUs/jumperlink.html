@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Smooth Jumper Link Example (JavaScript)</title>
+    <style>
+        /* Optional: Add smooth scrolling for all links that use a hash, 
+           though the JS is more controlled for specific elements. */
+        /* html {
+            scroll-behavior: smooth;
+        } */
+    </style>
+</head>
+<body>
+
+    ## 🖱️ Jump Link Area (JavaScript)
+
+    <p>Click <a id="smooth-jump-link" href="#target-section">here to jump smoothly</a> to the section below.</p>
+
+    <div style="height: 1000px; background-color: #f0f0f0; padding: 20px;">
+        <p>Scrollable space to demonstrate the jump...</p>
+        <p>...</p>
+        <p>...</p>
+    </div>
+
+    <h3 id="target-section">🚀 Target Section Reached!</h3>
+    <p>You have successfully jumped to this part of the page.</p>
+
+    <script>
+        // 3. Get the link element and the target element
+        const jumpLink = document.getElementById('smooth-jump-link');
+        const targetSection = document.getElementById('target-section');
+
+        // 4. Attach an event listener to the link
+        jumpLink.addEventListener('click', function(event) {
+            
+            // a. **Prevent the default anchor jump** //    (which is instantaneous and not smooth)
+            event.preventDefault(); 
+
+            // b. Use the scrollIntoView method on the target element
+            //    The 'smooth' behavior handles the animation
+            targetSection.scrollIntoView({
+                behavior: 'smooth',
+                block: 'start' // Aligns the top of the element to the top of the viewport
+            });
+        });
+    </script>
+
+</body>
+</html>

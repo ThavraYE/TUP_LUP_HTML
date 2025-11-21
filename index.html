@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.4.1/dist/css/bootstrap.min.css" integrity="sha384-Vkoo8x4CGsO3+Hhxv8T/Q5PaXtkKtu6ug5TOeNV6gBiFeWPGFN9MuhOf23Q9Ifjh" crossorigin="anonymous">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+</head>
+<body>
+    <div class="container-fluid position-relative">
+        <!-- <div class="img_head">
+            <img src="./image/image.png" alt="" class="w-100 h-100px">
+        </div> -->
+        <!-- menu -->
+        <div class="main_menu d-flex justify-content-around align-item-center fixed z-[99999px] bg-[#EEEEEE]">
+            <div class="logo w-25 h-100px">
+                <img src="./image/foedLogo-removebg-preview.png" alt="" class="w-[180px] h-100px object-fit">
+            </div>
+            <div class="manu ">
+                <div class="navbar h-100px">
+                    <li><a href="index.html" class="pt-serif-regular color_dark">Home</a></li>
+                    <div class="dropdown ">
+                        <li><a href="aboutUs.html" class="dropbtn pt-serif-regular" >About Us</a></li>
+                        <div class="dropdown-content w_250px top_5px">
+                            <li class="p_10px_20px_10px_0px "><a href="#about-faculty" class="pt-serif-regular">About Faculty of Education</a></li>
+                                <div class="sub-dropdown-content w_200px top_5px l_250px">
+                                    <li class="p_10px_20px_10px_0px"><a href="#vision" class="pt-serif-regular">Vision</a></li>
+                                    <li class="p_10px_20px_10px_0px"><a href="#mission" class="pt-serif-regular">Mission</a></li>
+                                    <li class="p_10px_20px_10px_0px"><a href="#education-philosophy" class="pt-serif-regular">Education Philosophy</a></li>
+                                </div>
+                            
+                            <li class="p_10px_20px_10px_0px"><a href="#about-upskilling" class="pt-serif-regular">About the Upskilling Programs</a></li>
+                            <div class="sub-dropdown-content top_45px l_250px">
+                                <li class="p_10px_20px_10px_0px"><a href="#upskilling-vision" class="pt-serif-regular">Vision</a></li>
+                                <li class="p_10px_20px_10px_0px"><a href="#upskilling-mission" class="pt-serif-regular">Mission</a></li>
+                            </div>
+                            <li class="p_10px_20px_10px_0px"><a href="#our-management" class="pt-serif-regular">Our Management and Teams</a></li>
+                            <div class="sub-dropdown-content top_90px l_250px">
+                                <li class="p_10px_20px_10px_0px"><a href="aboutUs.html" class="pt-serif-regular">Dean</a></li>
+                                <li class="p_10px_20px_10px_0px"><a href="#vice-dean" class="pt-serif-regular">Vice Dean</a></li>
+                                <li class="p_10px_20px_10px_0px"><a href="#project-operation" class="pt-serif-regular">Project Operation Manager</a></li>
+                                <li class="p_10px_20px_10px_0px"><a href="#ece-coordinator" class="pt-serif-regular">ECE Coordinator and Team</a></li>
+                                <li class="p_10px_20px_10px_0px"><a href="#pe-coordinator" class="pt-serif-regular">PE Coordinator and Team</a></li>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="dropdown">
+                        <li><a href="program.html" class="dropbtn pt-serif-regular" >Programs</a></li>
+                        <div class="dropdown-content w_250px">
+                                <li class="p_10px_20px_10px_0px"><a class="dropbtn bokor-regular">កម្មវិធីលើកកម្ពស់គុណវុឌ្ឍិគណៈគ្រប់គ្រងសាលារៀន</a></li>
+                                <div class="sub-dropdown-content w_200px top_5px l_250px">
+                                    <li class="p_10px_20px_10px_0px"><a href="#bachelor-program1" class="dropbtn bokor-regular">វិញ្ញាបនបត្រគ្រប់គ្រងអបរំកុមារតូច</a></li>
+                                    <li class="p_10px_20px_10px_0px"><a href="#bachelor-program2" class="dropbtn bokor-regular">វិញ្ញាបនបត្រគ្រប់គ្រងអប់រំបឋមសិក្សា</a></li>
+                                    <li class="p_10px_20px_10px_0px"><a href="#bachelor-program3" class="dropbtn bokor-regular">បរិញ្ញបត្រគ្រប់គ្រងអប់រំកុមារតូច</a></li>
+                                    <li class="p_10px_20px_10px_0px"><a href="#bachelor-program4" class="dropbtn bokor-regular">បរិញ្ញបត្រគ្រប់គ្រងអប់រំមធ្យមសិក្សា</a></li>
+                                    <li class="p_10px_20px_10px_0px"><a href="#bachelor-program5" class="dropbtn bokor-regular">បរិញ្ញបត្រជាន់ខ្ពស់គ្រប់គ្រងអប់រំកុមារតូច</a></li>
+                                    <li class="p_10px_20px_10px_0px"><a href="#bachelor-program6" class="dropbtn bokor-regular">បរិញ្ញបត្រជាន់ខ្ពស់គ្រប់គ្រងអប់រំមធ្យមសិក្សា</a></li>
+                                    <li class="p_10px_20px_10px_0px"><a href="#bachelor-program7" class="dropbtn bokor-regular">បណ្ឌិតអប់រំកុមារតូច</a></li>
+                                    <li class="p_10px_20px_10px_0px"><a href="#bachelor-program8" class="dropbtn bokor-regular">បណ្ឌិតអប់រំបឋមសិក្សា</a></li>
+                                    <li class="p_10px_20px_10px_0px"><a href="#bachelor-program9" class="dropbtn bokor-regular">បណ្ឌិតអប់រំមធ្យមសិក្សា</a></li>
+                                </div>
+                                <li class="p_10px_20px_10px_0px"><a class="dropbtn bokor-regular">កម្មវិធីលើកកម្ពស់គុណវុឌ្ឍិគ្រូបង្រៀន</a></li>
+                                <div class="sub-dropdown-content w_200px top_70px l_250px ">
+                                    <li class="p_10px_20px_10px_0px upskilling"><a href="#upskilling-program1" class="dropbtn bokor-regular">បរិញ្ញាបត្រ</a></li>
+                                    <div class="sub-dropdown pedagogy l_200px w_200px top_5px"> 
+                                       <li class="p_10px_20px_10px_0px"> <a href="#pedagogy-program1" class="dropbtn bokor-regular">អប់រំកុមារតូច</a></li>
+                                       <li class="p_10px_20px_10px_0px"> <a href="#pedagogy-program2" class="dropbtn bokor-regular">វិជ្ជាជីវៈគ្រូបង្រៀន ឯកទេសអក្សរសាស្ត្រខ្មែរ </a></li>
+                                       <li class="p_10px_20px_10px_0px"> <a href="#pedagogy-program2" class="dropbtn bokor-regular">វិជ្ជាជីវៈគ្រូបង្រៀន ឯកទេសប្រវត្តិវវិទ្យា </a></li>
+                                       <li class="p_10px_20px_10px_0px"> <a href="#pedagogy-program2" class="dropbtn bokor-regular">វិជ្ជាជីវៈគ្រូបង្រៀន ឯកទេសគណិតវិទ្យា </a></li>
+                                       <li class="p_10px_20px_10px_0px"> <a href="#pedagogy-program2" class="dropbtn bokor-regular">វិជ្ជាជីវៈគ្រូបង្រៀន ឯកទេសរូបវិទ្យា</a></li>
+                                       <li class="p_10px_20px_10px_0px"> <a href="#pedagogy-program2" class="dropbtn bokor-regular">វិជ្ជាជីវៈគ្រូបង្រៀន ឯកទេសគីមី </a></li>
+                                       <li class="p_10px_20px_10px_0px"> <a href="#pedagogy-program2" class="dropbtn bokor-regular">វិជ្ជាជីវៈគ្រូបង្រៀន ឯកទេសជីវវិទ្យា</a></li>
+                                    </div>
+                                    <li class="p_10px_20px_10px_0px upskilling"><a href="#upskilling-program1" class="dropbtn bokor-regular">បរិញ្ញាបត្រជាន់ខ្ពស់</a></li>
+                                    <div class="sub-dropdown pedagogy l_200px w_200px  top_45px">
+                                       <li class="p_10px_20px_10px_0px"> <a href="#pedagogy-program2" class="dropbtn bokor-regular">វិជ្ជាជីវៈគ្រូបង្រៀន ឯកទេសជីវវិទ្យា</a></li>
+                                       <li class="p_10px_20px_10px_0px"> <a href="#pedagogy-program2" class="dropbtn bokor-regular">វិជ្ជាជីវៈគ្រូបង្រៀន ឯកទេសជីវវិទ្យា</a></li>
+                                       <li class="p_10px_20px_10px_0px"> <a href="#teacher-program1" class="dropbtn bokor-regular">វិជ្ជាជីវៈគ្រូបង្រៀន ឯកទេសអក្សរសាស្ត្រខ្មែរ </a></li>
+                                       <li class="p_10px_20px_10px_0px"> <a href="#teacher-program2" class="dropbtn bokor-regular">វិជ្ជាជីវៈគ្រូបង្រៀន ឯកទេសប្រវត្តិវវិទ្យា</a></li>
+                                       <li class="p_10px_20px_10px_0px"> <a href="#teacher-program3" class="dropbtn bokor-regular">វិជ្ជាជីវៈគ្រូបង្រៀន ឯកទេសគណិតវិទ្យា</a></li>
+                                       <li class="p_10px_20px_10px_0px"> <a href="#teacher-program4" class="dropbtn bokor-regular">វិជ្ជាជីវៈគ្រូបង្រៀន ឯកទេសរូបវិទ្យា</a></li>
+                                       <li class="p_10px_20px_10px_0px"> <a href="#teacher-program5" class="dropbtn bokor-regular">វិជ្ជាជីវៈគ្រូបង្រៀន ឯកទេសគីមី</a></li>
+                                       <li class="p_10px_20px_10px_0px"> <a href="#teacher-program6" class="dropbtn bokor-regular">វិជ្ជាជីវៈគ្រូបង្រៀន ឯកទេសជីវវិទ្យា</a></li>
+                                    </div>
+                                    <li class="p_10px_20px_10px_0px upskilling"><a href="#upskilling-program1" class="dropbtn bokor-regular">បណ្ឌិតអប់រំ</a></li>
+                                    <div class="sub-dropdown pedagogy l_200px w_200px  top_90px">
+                                       <li class="p_10px_20px_10px_0px"> <a href="#teacher-program1" class="dropbtn bokor-regular">វិជ្ជាជីវៈគ្រូបង្រៀន ឯកទេសអក្សរសាស្ត្រខ្មែរ </a></li>
+                                       <li class="p_10px_20px_10px_0px"> <a href="#teacher-program2" class="dropbtn bokor-regular">វិជ្ជាជីវៈគ្រូបង្រៀន ឯកទេសប្រវត្តិវវិទ្យា</a></li>
+                                       <li class="p_10px_20px_10px_0px"> <a href="#teacher-program3" class="dropbtn bokor-regular">វិជ្ជាជីវៈគ្រូបង្រៀន ឯកទេសគណិតវិទ្យា</a></li>
+                                       <li class="p_10px_20px_10px_0px"> <a href="#teacher-program4" class="dropbtn bokor-regular">វិជ្ជាជីវៈគ្រូបង្រៀន ឯកទេសរូបវិទ្យា</a></li>
+                                       <li class="p_10px_20px_10px_0px"> <a href="#teacher-program5" class="dropbtn bokor-regular">វិជ្ជាជីវៈគ្រូបង្រៀន ឯកទេសគីមី</a></li>
+                                       <li class="p_10px_20px_10px_0px"> <a href="#teacher-program6" class="dropbtn bokor-regular">វិជ្ជាជីវៈគ្រូបង្រៀន ឯកទេសជីវវិទ្យា</a></li>
+                                    </div>
+                                </div>
+                                
+                                    
+                                    
+                            </div> 
+                    </div>
+                    <div class="dropdown">
+                        <li><a href="pastProject.html" class="dropbtn pt-serif-regular" >Past Projects</a></li>
+                        <div class="dropdown-content w_100px">
+                            <li class="p_10px_20px_10px_0px"><a href="#seip" class="pt-serif-regular">SEIP</a></li>
+                            <div class="sub-dropdown-content l_100px top_5px">
+                                <li class="p_10px_20px_10px_0px"><a href="#tup" class="pt-serif-regular">TUP</a></li>
+                                <li class="p_10px_20px_10px_0px"><a href="#lup" class="pt-serif-regular">LUP</a></li>
+                            </div>
+                            <li class="p_10px_20px_10px_0px"><a href="#heip" class="pt-serif-regular">HEIP</a></li>
+                            <div class="sub-dropdown-content  top_45px l_100px">
+                                <li class="p_10px_20px_10px_0px"><a href="#ece" class="pt-serif-regular">ECE</a></li>
+                                <li class="p_10px_20px_10px_0px"><a href="#cehetli" class="pt-serif-regular">CEHETLI</a></li>
+                            </div>
+                        </div> 
+                    </div>
+
+                    <div class="dropdown">
+                        <li><a href="career.html" class="dropbtn pt-serif-regular">Career</a></li>
+                        <div class="dropdown-content w_250px">
+                            <li class="p_10px_20px_10px_0px"><a href="#internship" class="pt-serif-regular">Internship Opportunity</a></li>
+                            <li class="p_10px_20px_10px_0px"><a href="#opportunity" class="pt-serif-regular">ECE</a></li>
+                            <li class="p_10px_20px_10px_0px"><a href="#opportunity" class="pt-serif-regular">PE</a></li>
+                            <li class="p_10px_20px_10px_0px"><a href="#opportunity" class="pt-serif-regular">SE TUP</a></li>
+                            <li class="p_10px_20px_10px_0px"><a href="#opportunity" class="pt-serif-regular">SE LUP</a></li>
+                            <li class="p_10px_20px_10px_0px"><a href="#opportunity" class="pt-serif-regular">EdTech</a></li>
+                        </div>
+                    </div>
+
+                    <div class="dropdown">
+                        <li><a href="contectUs.html" class="dropbtn pt-serif-regular">Contact Us</a></li>
+                        <div class="dropdown-content w_250px l_250px">
+                            <li class="p_10px_20px_10px_0px"><a href="#faculty-of-education-contact" class="pt-serif-regular">Faculty of Education</a></li>
+                            <li class="p_10px_20px_10px_0px"><a href="#prof-sok-soth" class="pt-serif-regular">Prof. Sok Soth, Dean</a></li>
+                            <li class="p_10px_20px_10px_0px"><a href="mailto:sok.soth@rupp.edu.kh" class="pt-serif-regular">sok.soth@rupp.edu.kh</a></li>
+                            <li class="p_10px_20px_10px_0px"><a href="#asso-mam-socheath" class="pt-serif-regular">Asso. Mam Socheath, Vice Dean</a></li>
+                            <li class="p_10px_20px_10px_0px"><a href="mailto:mam.socheath@rupp.edu.kh" class="pt-serif-regular">mam.socheath@rupp.edu.kh</a></li>
+                            <li class="p_10px_20px_10px_0px"><a href="#ece-coordinator" class="pt-serif-regular">ECE Coordinator</a></li>
+                            <li class="p_10px_20px_10px_0px"><a href="#miss-leang-lengngich" class="pt-serif-regular">Miss Leang Lengngich</a></li>
+                            <li class="p_10px_20px_10px_0px"><a href="mailto:leang.lengngich@rupp.edu.kh" class="pt-serif-regular">leang.lengngich@rupp.edu.kh</a></li>
+                            <li class="p_10px_20px_10px_0px"><a href="#pe-coordinator-contact" class="pt-serif-regular">PE Coordinator</a></li>
+                            <li class="p_10px_20px_10px_0px"><a href="#se-tup-coordinator" class="pt-serif-regular">SE TUP Coordinator</a></li>
+                            <li class="p_10px_20px_10px_0px"><a href="#se-lup-coordinator" class="pt-serif-regular">SE LUP Coordinator</a></li>
+                            <li class="p_10px_20px_10px_0px"><a href="#edtech-coordinator" class="pt-serif-regular">EdTech Coordinator</a></li>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- swipper -->
+    <div class="row inset-shadow-sm inset-shadow-indigo-500/50 w-full mb-[30px]">
+        <div class="col-5 mt-[110px]">
+        <div id="swiper-container" class="w-full ms-[15px] max-w-2xl bg-white shadow-2xl rounded-xl overflow-hidden relative mt-3">    
+            <!-- Swiper Track (The element that moves) -->
+            <div id="swiper-track" class="swiper-track">
+                <div class="swiper-slide h-96">
+                    <img src="./image/swipperImg2 (2).jpg" 
+                        alt="Nature scene" 
+                        class="w-full h-full object-cover rounded-xl"
+                        onerror="this.onerror=null;this.src='https://placehold.co/1000x400/9ca3af/000000?text=Image+Load+Error';"
+                    >
+                </div>
+                <div class="swiper-slide h-96">
+                    <img src="./image/swipperImg2 (3).jpg" 
+                        alt="Cityscape at night" 
+                        class="w-full h-full object-cover rounded-xl"
+                        onerror="this.onerror=null;this.src='https://placehold.co/1000x400/9ca3af/000000?text=Image+Load+Error';"
+                    >
+                </div>
+                <div class="swiper-slide h-96">
+                    <img src="./image/swipperImg1.jpg" 
+                        alt="Abstract geometric design" 
+                        class="w-full h-full object-cover rounded-xl"
+                        onerror="this.onerror=null;this.src='https://placehold.co/1000x400/9ca3af/000000?text=Image+Load+Error';"
+                    >
+                </div>
+            </div>
+
+            <!-- Navigation Buttons -->
+            <button id="prev-btn" class="d-none absolute top-1/2 left-4 transform -translate-y-1/2 bg-black bg-opacity-50 text-white p-3 rounded-full hover:bg-opacity-70 transition duration-300">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7" />
+                </svg>
+            </button>
+            <button id="next-btn" class="d-none absolute top-1/2 right-4 transform -translate-y-1/2 bg-black bg-opacity-50 text-white p-3 rounded-full hover:bg-opacity-70 transition duration-300">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" />
+                </svg>
+            </button>
+
+            <!-- Dots Indicator -->
+            <div id="dots-container" class="absolute bottom-4 left-0 right-0 flex justify-center space-x-2">
+                <!-- Dots will be generated by JavaScript -->
+            </div>
+        </div>
+        </div>
+        <div class="col-7 mt-[125px]  ">
+            <h1 class="pt-serif-regular text-2xl">Faculty of Education</h1>
+            <span class="pt-serif-regular me-[15px]">
+                The Faculty of Education (FoEd) stands as a beacon of academic excellence with its three pivotal departments: Educational Studies, Higher Education Management and Development, and Lifelong Learning. At the heart of FoEd lies our Center for Educational Research and Training, a hub for cutting-edge educational practices and innovations.
+                Our programs span a comprehensive range, from Certificates to Bachelor's (Cohort 5 as of 2024), Master's (Cohort 20 as of 2024), and Ph.D. degrees in Education (Cohort 5 as of 2024). Since 2018, the Ministry of Education, Youth, and Sport has entrusted FoEd with the critical role of professional development for principals and teachers nationwide through our renowned TUP and LUP programs for early childhood education, primary education and secondary education sub-sectors. Our contributions to significant initiatives like the Secondary Education Improvement Project (SEIP 2018-2022, 100 target lower secondary schools) and the ongoing General Education Improvement Project (GEIP 2022-2026, 1700 Schools from ECE, PE and SE) underscore our commitment to educational excellence.
+                Moreover, FoEd offers research consultancy services and professional development short courses at its Center for Educational Research and Training. These services extend to development agencies, non-governmental organizations, public and private higher education institutions, and government ministries, ensuring our impact is both wide-reaching and profound.
+                Our unwavering commitment is to foster an environment of continuous learning and growth, equipping educators to thrive in a dynamic educational landscape. Join us at the Faculty of Education, where we shape the future of education together.
+
+                <h1 class="pt-serif-regular text-2xl"> FoE’s Educational Philosophy</h1>
+                The Educational Philosophy of the Faculty of Education focuses on developing human capital through best practices across all concerned educational sub-sectors. This philosophy emphasizes the following traits: the ability to research and innovate, make well-informed decisions, uphold ethical standards, and be well-rounded and accountable citizens. It also includes the ability to thrive in a multicultural society, understand national and regional potentials, and self-develop as education specialists who contribute to national economic development and growth while simultaneously conserving the country's cultural and natural resources.
+            </span>
+        </div>
+    </div>
+
+        <!-- Dean and Vice Dean -->
+    <center><h1 class="pt-serif-bold text-2xl" >Our Management and Teams</h1></center>
+    <div class="row  w-full"> 
+        <div class="col-7 mt-[20px]">
+            <div class="profileDetail ms-[15px]">
+                <span class="pt-serif-regular">
+                    <h1 class="pt-serif-bold"> Prof. Dr. Sok Soth</h1>
+                     has been the Dean of the Faculty of Education at the Royal University of Phnom Penh (RUPP) since 2016. He holds a Master's Degree in English Language Teaching from De La Salle University, Philippines, and a Ph.D. in Education from Victoria University, Melbourne, Australia, under Australian Leadership Award. With over a decade of experience as an Applied Linguistics lecturer, researcher, and teacher trainer, Dr. Soth's research interests focus on language and culture, particularly their influence on identity and educational practices. He is also interested in Curriculum and Instruction. His dedication to enhancing educational quality and professional development has made him a respected figure in the field of education.
+                </span>
+            </div>
+        </div>
+        <div class="col-5 mt-[20px]">
+            <div class="profile rounded-md overflow-hidden shadow-xl">
+                <img src="./image/soksothImage.jpg" alt="">
+            </div>
+            
+        </div> 
+    </div>
+    <div class="row mt-[20px] w-full"> 
+        <div class="col-5 mt-[20px]">
+            <div class="profile ms-[15px] rounded-md overflow-hidden shadow-xl">
+                <img src="./image/vice dean.png" alt="">
+            </div>
+        </div>
+        <div class="col-7 mt-[20px]">
+           <div class="profileDetail ">
+                <span class="pt-serif-regular">
+                    <h1 class="pt-serif-bold">Associate Prof. Dr.Mam Socheath</h1>
+                     has worked in the field of education since 2005 through secondary education level as a teacher of English and tertiary education level as a lecturer and researcher. He graduated his Ph.D. in Development Education from Chulalongkorn University after earning his Bachelor of Education in TEFL and Master of Education in Educational Research and Evaluation, and attending the teacher training courses for Teacher of Basic Education and Teacher with Higher Education degrees. The areas of his interests include educational policy and leadership, educational evaluation, teaching methodology and pedagogy, teacher education, and education for sustainable development. His major publication relates to research and teaching about sustainability in Cambodia universities, capacity building of faculty members to promote sustainability in Cambodian HEIs, and university student engagement in local communities towards sustainability in Cambodia.     
+                </span>
+            </div> 
+        </div>
+    </div>
+
+    <center><h1 class="pt-serif-bold text-2xl">Past Projects</h1></center>
+    <div class="row">
+        
+        
+    </div>
+
+
+
+
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

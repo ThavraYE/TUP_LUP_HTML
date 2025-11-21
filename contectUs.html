@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.4.1/dist/css/bootstrap.min.css" integrity="sha384-Vkoo8x4CGsO3+Hhxv8T/Q5PaXtkKtu6ug5TOeNV6gBiFeWPGFN9MuhOf23Q9Ifjh" crossorigin="anonymous">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+</head>
+<body>
+    <div class="container-fluid position-relative">
+        <!-- <div class="img_head">
+            <img src="./image/image.png" alt="" class="w-100 h-100px">
+        </div> -->
+        <!-- menu -->
+        <div class="main_menu d-flex justify-content-around align-item-center fixed z-[99999px] bg-[#EEEEEE]">
+            <div class="logo w-25 h-100px">
+                <img src="./image/foedLogo-removebg-preview.png" alt="" class="w-[180px] h-100px object-fit">
+            </div>
+            <div class="manu ">
+                <div class="navbar h-100px">
+                    <li><a href="index.html" class="pt-serif-regular color_dark">Home</a></li>
+                    <div class="dropdown ">
+                        <li><a href="aboutUs.html" class="dropbtn pt-serif-regular" >About Us</a></li>
+                        <div class="dropdown-content w_250px top_5px">
+                            <li class="p_10px_20px_10px_0px "><a href="#about-faculty" class="pt-serif-regular">About Faculty of Education</a></li>
+                                <div class="sub-dropdown-content w_200px top_5px l_250px">
+                                    <li class="p_10px_20px_10px_0px"><a href="#vision" class="pt-serif-regular">Vision</a></li>
+                                    <li class="p_10px_20px_10px_0px"><a href="#mission" class="pt-serif-regular">Mission</a></li>
+                                    <li class="p_10px_20px_10px_0px"><a href="#education-philosophy" class="pt-serif-regular">Education Philosophy</a></li>
+                                </div>
+                            
+                            <li class="p_10px_20px_10px_0px"><a href="#about-upskilling" class="pt-serif-regular">About the Upskilling Programs</a></li>
+                            <div class="sub-dropdown-content top_45px l_250px">
+                                <li class="p_10px_20px_10px_0px"><a href="#upskilling-vision" class="pt-serif-regular">Vision</a></li>
+                                <li class="p_10px_20px_10px_0px"><a href="#upskilling-mission" class="pt-serif-regular">Mission</a></li>
+                            </div>
+                            <li class="p_10px_20px_10px_0px"><a href="#our-management" class="pt-serif-regular">Our Management and Teams</a></li>
+                            <div class="sub-dropdown-content top_90px l_250px">
+                                <li class="p_10px_20px_10px_0px"><a href="#dean" class="pt-serif-regular">Dean</a></li>
+                                <li class="p_10px_20px_10px_0px"><a href="#vice-dean" class="pt-serif-regular">Vice Dean</a></li>
+                                <li class="p_10px_20px_10px_0px"><a href="#project-operation" class="pt-serif-regular">Project Operation Manager</a></li>
+                                <li class="p_10px_20px_10px_0px"><a href="#ece-coordinator" class="pt-serif-regular">ECE Coordinator and Team</a></li>
+                                <li class="p_10px_20px_10px_0px"><a href="#pe-coordinator" class="pt-serif-regular">PE Coordinator and Team</a></li>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="dropdown">
+                        <li><a href="program.html" class="dropbtn pt-serif-regular" >Programs</a></li>
+                        <div class="dropdown-content w_250px">
+                                <li class="p_10px_20px_10px_0px"><a class="dropbtn bokor-regular">កម្មវិធីលើកកម្ពស់គុណវុឌ្ឍិគណៈគ្រប់គ្រងសាលារៀន</a></li>
+                                <div class="sub-dropdown-content w_200px top_5px l_250px">
+                                    <li class="p_10px_20px_10px_0px"><a href="#bachelor-program1" class="dropbtn bokor-regular">វិញ្ញាបនបត្រគ្រប់គ្រងអបរំកុមារតូច</a></li>
+                                    <li class="p_10px_20px_10px_0px"><a href="#bachelor-program2" class="dropbtn bokor-regular">វិញ្ញាបនបត្រគ្រប់គ្រងអប់រំបឋមសិក្សា</a></li>
+                                    <li class="p_10px_20px_10px_0px"><a href="#bachelor-program3" class="dropbtn bokor-regular">បរិញ្ញបត្រគ្រប់គ្រងអប់រំកុមារតូច</a></li>
+                                    <li class="p_10px_20px_10px_0px"><a href="#bachelor-program4" class="dropbtn bokor-regular">បរិញ្ញបត្រគ្រប់គ្រងអប់រំមធ្យមសិក្សា</a></li>
+                                    <li class="p_10px_20px_10px_0px"><a href="#bachelor-program5" class="dropbtn bokor-regular">បរិញ្ញបត្រជាន់ខ្ពស់គ្រប់គ្រងអប់រំកុមារតូច</a></li>
+                                    <li class="p_10px_20px_10px_0px"><a href="#bachelor-program6" class="dropbtn bokor-regular">បរិញ្ញបត្រជាន់ខ្ពស់គ្រប់គ្រងអប់រំមធ្យមសិក្សា</a></li>
+                                    <li class="p_10px_20px_10px_0px"><a href="#bachelor-program7" class="dropbtn bokor-regular">បណ្ឌិតអប់រំកុមារតូច</a></li>
+                                    <li class="p_10px_20px_10px_0px"><a href="#bachelor-program8" class="dropbtn bokor-regular">បណ្ឌិតអប់រំបឋមសិក្សា</a></li>
+                                    <li class="p_10px_20px_10px_0px"><a href="#bachelor-program9" class="dropbtn bokor-regular">បណ្ឌិតអប់រំមធ្យមសិក្សា</a></li>
+                                </div>
+                                <li class="p_10px_20px_10px_0px"><a class="dropbtn bokor-regular">កម្មវិធីលើកកម្ពស់គុណវុឌ្ឍិគ្រូបង្រៀន</a></li>
+                                <div class="sub-dropdown-content w_200px top_70px l_250px ">
+                                    <li class="p_10px_20px_10px_0px upskilling"><a href="#upskilling-program1" class="dropbtn bokor-regular">បរិញ្ញាបត្រ</a></li>
+                                    <div class="sub-dropdown pedagogy l_200px w_200px top_5px"> 
+                                       <li class="p_10px_20px_10px_0px"> <a href="#pedagogy-program1" class="dropbtn bokor-regular">អប់រំកុមារតូច</a></li>
+                                       <li class="p_10px_20px_10px_0px"> <a href="#pedagogy-program2" class="dropbtn bokor-regular">វិជ្ជាជីវៈគ្រូបង្រៀន ឯកទេសអក្សរសាស្ត្រខ្មែរ </a></li>
+                                       <li class="p_10px_20px_10px_0px"> <a href="#pedagogy-program2" class="dropbtn bokor-regular">វិជ្ជាជីវៈគ្រូបង្រៀន ឯកទេសប្រវត្តិវវិទ្យា </a></li>
+                                       <li class="p_10px_20px_10px_0px"> <a href="#pedagogy-program2" class="dropbtn bokor-regular">វិជ្ជាជីវៈគ្រូបង្រៀន ឯកទេសគណិតវិទ្យា </a></li>
+                                       <li class="p_10px_20px_10px_0px"> <a href="#pedagogy-program2" class="dropbtn bokor-regular">វិជ្ជាជីវៈគ្រូបង្រៀន ឯកទេសរូបវិទ្យា</a></li>
+                                       <li class="p_10px_20px_10px_0px"> <a href="#pedagogy-program2" class="dropbtn bokor-regular">វិជ្ជាជីវៈគ្រូបង្រៀន ឯកទេសគីមី </a></li>
+                                       <li class="p_10px_20px_10px_0px"> <a href="#pedagogy-program2" class="dropbtn bokor-regular">វិជ្ជាជីវៈគ្រូបង្រៀន ឯកទេសជីវវិទ្យា</a></li>
+                                    </div>
+                                    <li class="p_10px_20px_10px_0px upskilling"><a href="#upskilling-program1" class="dropbtn bokor-regular">បរិញ្ញាបត្រជាន់ខ្ពស់</a></li>
+                                    <div class="sub-dropdown pedagogy l_200px w_200px  top_45px">
+                                       <li class="p_10px_20px_10px_0px"> <a href="#pedagogy-program2" class="dropbtn bokor-regular">វិជ្ជាជីវៈគ្រូបង្រៀន ឯកទេសជីវវិទ្យា</a></li>
+                                       <li class="p_10px_20px_10px_0px"> <a href="#pedagogy-program2" class="dropbtn bokor-regular">វិជ្ជាជីវៈគ្រូបង្រៀន ឯកទេសជីវវិទ្យា</a></li>
+                                       <li class="p_10px_20px_10px_0px"> <a href="#teacher-program1" class="dropbtn bokor-regular">វិជ្ជាជីវៈគ្រូបង្រៀន ឯកទេសអក្សរសាស្ត្រខ្មែរ </a></li>
+                                       <li class="p_10px_20px_10px_0px"> <a href="#teacher-program2" class="dropbtn bokor-regular">វិជ្ជាជីវៈគ្រូបង្រៀន ឯកទេសប្រវត្តិវវិទ្យា</a></li>
+                                       <li class="p_10px_20px_10px_0px"> <a href="#teacher-program3" class="dropbtn bokor-regular">វិជ្ជាជីវៈគ្រូបង្រៀន ឯកទេសគណិតវិទ្យា</a></li>
+                                       <li class="p_10px_20px_10px_0px"> <a href="#teacher-program4" class="dropbtn bokor-regular">វិជ្ជាជីវៈគ្រូបង្រៀន ឯកទេសរូបវិទ្យា</a></li>
+                                       <li class="p_10px_20px_10px_0px"> <a href="#teacher-program5" class="dropbtn bokor-regular">វិជ្ជាជីវៈគ្រូបង្រៀន ឯកទេសគីមី</a></li>
+                                       <li class="p_10px_20px_10px_0px"> <a href="#teacher-program6" class="dropbtn bokor-regular">វិជ្ជាជីវៈគ្រូបង្រៀន ឯកទេសជីវវិទ្យា</a></li>
+                                    </div>
+                                    <li class="p_10px_20px_10px_0px upskilling"><a href="#upskilling-program1" class="dropbtn bokor-regular">បណ្ឌិតអប់រំ</a></li>
+                                    <div class="sub-dropdown pedagogy l_200px w_200px  top_90px">
+                                       <li class="p_10px_20px_10px_0px"> <a href="#teacher-program1" class="dropbtn bokor-regular">វិជ្ជាជីវៈគ្រូបង្រៀន ឯកទេសអក្សរសាស្ត្រខ្មែរ </a></li>
+                                       <li class="p_10px_20px_10px_0px"> <a href="#teacher-program2" class="dropbtn bokor-regular">វិជ្ជាជីវៈគ្រូបង្រៀន ឯកទេសប្រវត្តិវវិទ្យា</a></li>
+                                       <li class="p_10px_20px_10px_0px"> <a href="#teacher-program3" class="dropbtn bokor-regular">វិជ្ជាជីវៈគ្រូបង្រៀន ឯកទេសគណិតវិទ្យា</a></li>
+                                       <li class="p_10px_20px_10px_0px"> <a href="#teacher-program4" class="dropbtn bokor-regular">វិជ្ជាជីវៈគ្រូបង្រៀន ឯកទេសរូបវិទ្យា</a></li>
+                                       <li class="p_10px_20px_10px_0px"> <a href="#teacher-program5" class="dropbtn bokor-regular">វិជ្ជាជីវៈគ្រូបង្រៀន ឯកទេសគីមី</a></li>
+                                       <li class="p_10px_20px_10px_0px"> <a href="#teacher-program6" class="dropbtn bokor-regular">វិជ្ជាជីវៈគ្រូបង្រៀន ឯកទេសជីវវិទ្យា</a></li>
+                                    </div>
+                                </div>
+                                
+                                    
+                                    
+                            </div> 
+                    </div>
+                    <div class="dropdown">
+                        <li><a href="pastProject.html" class="dropbtn pt-serif-regular" >Past Projects</a></li>
+                        <div class="dropdown-content w_100px">
+                            <li class="p_10px_20px_10px_0px"><a href="#seip" class="pt-serif-regular">SEIP</a></li>
+                            <div class="sub-dropdown-content l_100px top_5px">
+                                <li class="p_10px_20px_10px_0px"><a href="#tup" class="pt-serif-regular">TUP</a></li>
+                                <li class="p_10px_20px_10px_0px"><a href="#lup" class="pt-serif-regular">LUP</a></li>
+                            </div>
+                            <li class="p_10px_20px_10px_0px"><a href="#heip" class="pt-serif-regular">HEIP</a></li>
+                            <div class="sub-dropdown-content  top_45px l_100px">
+                                <li class="p_10px_20px_10px_0px"><a href="#ece" class="pt-serif-regular">ECE</a></li>
+                                <li class="p_10px_20px_10px_0px"><a href="#cehetli" class="pt-serif-regular">CEHETLI</a></li>
+                            </div>
+                        </div> 
+                    </div>
+
+                    <div class="dropdown">
+                        <li><a href="career.html" class="dropbtn pt-serif-regular">Career</a></li>
+                        <div class="dropdown-content w_250px">
+                            <li class="p_10px_20px_10px_0px"><a href="#internship" class="pt-serif-regular">Internship Opportunity</a></li>
+                            <li class="p_10px_20px_10px_0px"><a href="#opportunity" class="pt-serif-regular">ECE</a></li>
+                            <li class="p_10px_20px_10px_0px"><a href="#opportunity" class="pt-serif-regular">PE</a></li>
+                            <li class="p_10px_20px_10px_0px"><a href="#opportunity" class="pt-serif-regular">SE TUP</a></li>
+                            <li class="p_10px_20px_10px_0px"><a href="#opportunity" class="pt-serif-regular">SE LUP</a></li>
+                            <li class="p_10px_20px_10px_0px"><a href="#opportunity" class="pt-serif-regular">EdTech</a></li>
+                        </div>
+                    </div>
+
+                    <div class="dropdown">
+                        <li><a href="contectUs.html" class="dropbtn pt-serif-regular">Contact Us</a></li>
+                        <div class="dropdown-content w_250px l_250px">
+                            <li class="p_10px_20px_10px_0px"><a href="#faculty-of-education-contact" class="pt-serif-regular">Faculty of Education</a></li>
+                            <li class="p_10px_20px_10px_0px"><a href="#prof-sok-soth" class="pt-serif-regular">Prof. Sok Soth, Dean</a></li>
+                            <li class="p_10px_20px_10px_0px"><a href="mailto:sok.soth@rupp.edu.kh" class="pt-serif-regular">sok.soth@rupp.edu.kh</a></li>
+                            <li class="p_10px_20px_10px_0px"><a href="#asso-mam-socheath" class="pt-serif-regular">Asso. Mam Socheath, Vice Dean</a></li>
+                            <li class="p_10px_20px_10px_0px"><a href="mailto:mam.socheath@rupp.edu.kh" class="pt-serif-regular">mam.socheath@rupp.edu.kh</a></li>
+                            <li class="p_10px_20px_10px_0px"><a href="#ece-coordinator" class="pt-serif-regular">ECE Coordinator</a></li>
+                            <li class="p_10px_20px_10px_0px"><a href="#miss-leang-lengngich" class="pt-serif-regular">Miss Leang Lengngich</a></li>
+                            <li class="p_10px_20px_10px_0px"><a href="mailto:leang.lengngich@rupp.edu.kh" class="pt-serif-regular">leang.lengngich@rupp.edu.kh</a></li>
+                            <li class="p_10px_20px_10px_0px"><a href="#pe-coordinator-contact" class="pt-serif-regular">PE Coordinator</a></li>
+                            <li class="p_10px_20px_10px_0px"><a href="#se-tup-coordinator" class="pt-serif-regular">SE TUP Coordinator</a></li>
+                            <li class="p_10px_20px_10px_0px"><a href="#se-lup-coordinator" class="pt-serif-regular">SE LUP Coordinator</a></li>
+                            <li class="p_10px_20px_10px_0px"><a href="#edtech-coordinator" class="pt-serif-regular">EdTech Coordinator</a></li>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="row w-full">
+            
+        </div>
+        <center><h1 class="pt-serif-bold text-2xl mt-[150px]">Contect Us</h1></center>
+
+
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

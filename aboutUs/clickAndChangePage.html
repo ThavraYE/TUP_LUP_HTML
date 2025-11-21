@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript Page Navigation</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f7f7f7;
+        }
+    </style>
+</head>
+<body class="p-8 md:p-12 min-h-screen flex items-center justify-center">
+
+    <div class="bg-white p-6 md:p-10 rounded-xl shadow-2xl max-w-lg w-full">
+        <h1 class="text-3xl font-bold text-gray-800 mb-6 border-b pb-2">
+            Click to Change Page (JavaScript)
+        </h1>
+
+        <p class="text-gray-600 mb-8">
+            These buttons use JavaScript's `window.location.href` to change the current URL, which forces the browser to load a new page.
+        </p>
+
+        <!-- Method 1: Navigate to a new external URL (e.g., Google) -->
+        <div class="mb-6">
+            <h2 class="text-xl font-semibold text-blue-600 mb-3">1. Simple Redirect</h2>
+            <p class="text-sm text-gray-500 mb-3">
+                Uses `window.location.href = 'url'` to instantly load the new page.
+            </p>
+            <button id="externalRedirectBtn"
+                class="w-full bg-blue-500 hover:bg-blue-600 text-white font-bold py-3 px-4 rounded-lg shadow-md transition duration-200 transform hover:scale-[1.01] focus:outline-none focus:ring-4 focus:ring-blue-300">
+                Dean
+            </button>
+        </div>
+
+        <!-- Method 2: Replace the current page in history (prevents 'back' button) -->
+        <div class="mb-6">
+            <h2 class="text-xl font-semibold text-green-600 mb-3">2. Replace Current History Entry</h2>
+            <p class="text-sm text-gray-500 mb-3">
+                Uses `window.location.replace('url')`. This acts like a redirect and prevents the user from navigating back to this page using the browser's back button.
+            </p>
+            <button id="replaceHistoryBtn"
+                class="w-full bg-green-500 hover:bg-green-600 text-white font-bold py-3 px-4 rounded-lg shadow-md transition duration-200 transform hover:scale-[1.01] focus:outline-none focus:ring-4 focus:ring-green-300">
+                Replace History Entry (Go to Example.com)
+            </button>
+        </div>
+
+        <div class="mt-8 pt-4 border-t text-sm text-gray-400">
+            Note: For security reasons in this sandbox environment, the external links will redirect to a placeholder page, but the underlying JavaScript logic is correctly implemented.
+        </div>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const externalRedirectBtn = document.getElementById('externalRedirectBtn');
+            const replaceHistoryBtn = document.getElementById('replaceHistoryBtn');
+            
+            const targetSection = document.getElementById('target_Dean');
+            // --- Method 1: Standard Redirect (Allows going back) ---
+            externalRedirectBtn.addEventListener('click', () => {
+                // Changing the href loads the new URL and adds the current page to browser history.
+                const newUrl = 'http://localhost:5501/TUP_LUP_Websiste/aboutUs.html'; 
+                console.log(`Redirecting to: ${newUrl} (Standard HREF)`);
+                window.location.href = newUrl;
+            });
+
+            
+        
+
+        // 4. Attach an event listener to the link
+     
+            // --- Method 2: Replace History Entry (Prevents going back) ---
+            replaceHistoryBtn.addEventListener('click', () => {
+                // The replace() method loads the new URL without adding the current page to the browser history.
+                const newUrl = 'https://www.example.com';
+                console.log(`Redirecting to: ${newUrl} (History Replace)`);
+                window.location.replace(newUrl);
+            });
+        });
+    </script>
+
+</body>
+</html>
