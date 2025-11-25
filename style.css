@@ -2,6 +2,7 @@
 @import url('https://fonts.googleapis.com/css2?family=Stack+Sans+Headline:wght@200..700&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=Bokor&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=PT+Serif:ital,wght@0,400;0,700;1,400;1,700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Google+Sans+Flex:opsz,wght@6..144,1..1000&display=swap');
 /* font-famaly */
 .Stack_Sans_Headline{
   font-family: "Stack Sans Headline", sans-serif;
@@ -9,40 +10,51 @@
   font-weight: 500 ;
   font-style: normal;
   font-variation-settings:"wdth" 100;
-  color: black;
+  /* color: black; */
 }
 .bokor-regular {
   font-family: "Bokor", system-ui;
   font-weight: 400;
   font-style: normal;
-  color: black;
+  /* color: black; */
 }
 .pt-serif-regular {
   font-family: "PT Serif", serif;
   font-weight: 400;
   font-style: normal;
+  /* color: black; */
 }
-
+.google-sans-flex {
+  font-family: "Google Sans Flex", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  font-variation-settings:
+    "slnt" 0,
+    "wdth" 100,
+    "GRAD" 0,
+    "ROND" 0;
+}
 .pt-serif-bold {
   font-family: "PT Serif", serif;
   font-weight: 700;
   font-style: normal;
+  /* color: black; */
 }
 
 .pt-serif-regular-italic {
   font-family: "PT Serif", serif;
   font-weight: 400;
   font-style: italic;
+  /* color: black; */
 }
 
 .pt-serif-bold-italic {
   font-family: "PT Serif", serif;
   font-weight: 700;
   font-style: italic;
+/* color: black; */
 }
-
-
-
 .container-fluid{
     height: 200vh;
      /* background-color: aqua;  */
@@ -91,6 +103,12 @@
 .object-fit{
     object-fit: contain;
 }
+.radius-10px{
+    border-radius: 10px;
+}
+.radius-20px{
+    border-radius: 20px;
+}
 /* manu */
 .navbar{
     display: flex;
@@ -112,7 +130,7 @@
     display: none;
     top: 60px;
     left: 0px;
-    background-color:#71C9CE;
+    background-color: #3396D3;
     position: absolute;
     z-index: 9999;
     /* width: 250px; */
@@ -124,9 +142,10 @@ li{
     padding: 18px 30px;
     border-radius: 5px;
     cursor: pointer;
+    color: #ffff;
 }
 li:hover{
-    background-color: #E3FDFD;
+    background-color: #dbe2ef3f;
 }
 li:hover + .dropdown-content{
     /* background-color: #000; */
@@ -140,7 +159,8 @@ li:hover + .dropdown-content{
     display: flex;
 }
 .sub-dropdown-content{
-    background-color: #A6E3E9;
+    /* background-color: #A6E3E9; */
+    background-color: #3396D3;
     position: absolute;
     display: none;
     border-radius: 5px;
@@ -149,7 +169,9 @@ li:hover + .dropdown-content{
 .sub-dropdown{
     position: absolute;
     display: none;
-    background-color: #CBF1F5;
+    /* background-color: #CBF1F5; */
+    background-color: #3396D3;
+
 }
 .dropdown-content .p_10px_20px_10px_0px:hover + .sub-dropdown-content{
     display: block;

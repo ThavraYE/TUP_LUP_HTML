@@ -150,7 +150,7 @@ document.addEventListener('DOMContentLoaded', () => {
             createDots();
             startTimer(); // Start the automatic loop
             updateSlidePosition(false); // Initialize position without transition
-        });
+});
 tailwind.config = {
             theme: {
                 extend: {
@@ -159,13 +159,13 @@ tailwind.config = {
                     },
                 }
             }
-        }
+}
 
 const jumpLink = document.getElementById('Dean');
-        const targetSection = document.getElementById('target_Dean');
+const targetSection = document.getElementById('target_Dean');
 
         // 4. Attach an event listener to the link
-        jumpLink.addEventListener('click', function(event) {
+jumpLink.addEventListener('click', function(event) {
             
             // a. **Prevent the default anchor jump** //    (which is instantaneous and not smooth)
             event.preventDefault(); 
@@ -176,7 +176,7 @@ const jumpLink = document.getElementById('Dean');
                 behavior: 'smooth',
                 block: 'start' // Aligns the top of the element to the top of the viewport
             });
-        })
+})
 const jumpLinkViceDean = document.getElementById('ViceDean');
 const targetViceDean = document.getElementById('targetViceDean');
 
@@ -187,3 +187,9 @@ jumpLinkViceDean.addEventListener('click',function(ViceDeanEvent){
         block: 'start'
     });
 })
+
+const FoeViewMore = document.getElementById('FoeViewMore');
+const FoeDetail = document.getElementById('FoeDetail');
+FoeViewMore.addEventListener('click', function() {
+    FoeDetail.style.height = '400px';
+});
